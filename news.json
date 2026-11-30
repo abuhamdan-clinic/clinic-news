@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T03:52:43Z",
+  "updated": "2026-11-30T03:51:58Z",
   "sources": {
     "who":    { "name": "منظمة الصحة العالمية", "badge": "WHO", "scope": "global", "color": "#1F77B4", "url": "https://www.who.int" },
     "fao":    { "name": "منظمة الأغذية والزراعة", "badge": "FAO", "scope": "global", "color": "#2E8B57", "url": "https://www.fao.org" },
@@ -10,6 +10,8 @@
     "jfda":   { "name": "المؤسسة العامة للغذاء والدواء", "badge": "الغذاء والدواء", "scope": "local", "color": "#E67E22", "url": "https://www.jfda.jo" }
   },
   "items": [
+    {"id": "2026-11-27-fao-hunger-hotspots-el-nino", "date": "2026-11-27", "title": "الفاو وبرنامج الأغذية العالمي: ظاهرة النينيو ترفع بؤر الجوع الساخنة إلى 16 مع خطر مجاعة في السودان وجنوب السودان", "category": "news", "scope": "global", "source": "fao", "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/en", "image": "https://www.fao.org/media/images/newsroomlibraries/default-album/uf1cive-15_017__riv7425.jpg?sfvrsn=fdda384c_4", "added": "2026-11-30"},
+    {"id": "2026-11-27-fda-chocolate-fudge-walnut-recall", "date": "2026-11-27", "title": "سحب حلوى «فدج الشوكولاتة» من شركة أبدالله في أمريكا لاحتوائها على الجوز دون ذكره على الملصق", "category": "regulation", "scope": "global", "source": "fda", "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen", "image": "", "added": "2026-11-30"},
     {"id": "2026-11-27-fda-preworkout-dmaa-recall", "date": "2026-11-27", "title": "سحب مكمّل «بري-فورمانس بلاك» قبل التمرين لاحتوائه على مادة DMAA غير مُعلنة قد ترفع ضغط الدم", "category": "news", "scope": "global", "source": "fda", "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-formance-black-due-undeclared-dmaa", "image": "", "added": "2026-11-29"},
     {"id": "2026-11-25-fao-mediterranean-diet-day", "date": "2026-11-25", "title": "الفاو تحتفي بأول يوم دولي للنظام الغذائي المتوسطي وتؤكد أهمية الغذاء الصحي الميسور والمستدام للجميع", "category": "news", "scope": "global", "source": "fao", "url": "https://www.fao.org/newsroom/detail/fao-marks-first-international-day-of-the-mediterranean-diet/en", "image": "https://www.fao.org/media/images/newsroomlibraries/breafing-notes/55671930860_cebfcf4b18_k4012bef5-7c03-40b8-8bdd-4963ce68f961.jpg?sfvrsn=7cd5b5e8_2", "added": "2026-11-27"},
     {"id": "2026-11-25-moh_jo-healthy-lifestyle-campaign-wave2", "date": "2026-11-25", "title": "وزارة الصحة تطلق موجة ثانية من حملة أنماط الحياة الصحية تركّز على التغذية والنشاط البدني وترك التدخين", "category": "recommendation", "scope": "local", "source": "moh_jo", "url": "https://www.moh.gov.jo/AR/NewsDetails/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%B5%D8%AD%D8%A9_%D8%AA%D8%B7%D9%84%D9%82_%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%A9_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9_%D9%85%D9%86_%D8%A7%D9%84%D8%AD%D9%85%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D9%88%D8%B9%D9%88%D9%8A%D8%A9_%D8%A8%D8%A3%D9%86%D9%85%D8%A7%D8%B7_%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9_%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9", "image": "", "added": "2026-11-26"},
