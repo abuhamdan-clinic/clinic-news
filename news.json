@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04T03:51:22Z",
+  "updated": "2026-12-05T03:51:42Z",
   "sources": {
     "who":    { "name": "منظمة الصحة العالمية", "badge": "WHO", "scope": "global", "color": "#1F77B4", "url": "https://www.who.int" },
     "fao":    { "name": "منظمة الأغذية والزراعة", "badge": "FAO", "scope": "global", "color": "#2E8B57", "url": "https://www.fao.org" },
@@ -10,6 +10,9 @@
     "jfda":   { "name": "المؤسسة العامة للغذاء والدواء", "badge": "الغذاء والدواء", "scope": "local", "color": "#E67E22", "url": "https://www.jfda.jo" }
   },
   "items": [
+    {"id": "2026-12-04-fao-appeal-2027-80-million", "date": "2026-12-04", "title": "الفاو تطلب 2.99 مليار دولار لمساعدة 80 مليون شخص يواجهون انعدام الأمن الغذائي في 2027", "category": "news", "scope": "global", "source": "fao", "url": "https://www.fao.org/newsroom/detail/fao-seeks-to-assist-80-million-people-in-2027/en", "image": "https://www.fao.org/media/images/newsroomlibraries/default-album/uf1dk7g-_chr2429120-gel-(1).jpg?sfvrsn=628da632_4", "added": "2026-12-05"},
+    {"id": "2026-12-04-fda-novacab-suspiros-cakes-listeria", "date": "2026-12-04", "title": "سحب كعكات «سوسبيروس» من أسواق أريزونا وكاليفورنيا لاحتمال تلوثها ببكتيريا الليستيريا", "category": "news", "scope": "global", "source": "fda", "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk", "image": "", "added": "2026-12-05"},
+    {"id": "2026-12-04-fda-augason-vegetable-medley-wheat", "date": "2026-12-04", "title": "سحب معلبات خضار مشكّلة «أوغاسون فارمز» في أمريكا لاحتوائها على قمح غير مُعلن على الملصق", "category": "news", "scope": "global", "source": "fda", "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-af-vegetable-medley", "image": "", "added": "2026-12-05"},
     {"id": "2026-12-03-fda-raw-shrooms-amanita-gummies", "date": "2026-12-03", "title": "سحب حلوى «ريست بلند» الجيلاتينية في أمريكا لاحتوائها على فطر أمانيتا غير المصرّح به غذائيًا", "category": "news", "scope": "global", "source": "fda", "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk", "image": "", "added": "2026-12-04"},
     {"id": "2026-12-02-efsa-semicarbazide-food", "date": "2026-12-02", "title": "الهيئة الأوروبية لا تستبعد خطرًا صحيًا لمادة السيميكاربازيد في الغذاء خاصة على الرضّع المعتمدين على الحليب الصناعي", "category": "recommendation", "scope": "global", "source": "efsa", "url": "https://www.efsa.europa.eu/en/news/semicarbazide-food-efsa-cannot-rule-out-potential-health-concern", "image": "https://www.efsa.europa.eu/sites/default/files/styles/social_media_share/public/2026-12/spoon_white_powder.jpg?h=f2fcf546&itok=68Yf4nhU", "added": "2026-12-04"},
     {"id": "2026-12-02-fao-sofa-2026-agrifood-systems", "date": "2026-12-02", "title": "تقرير الفاو لحالة الأغذية والزراعة 2026: إنتاج أكبر وسلاسل إمداد أطول ونقاط ضعف جديدة في النظم الغذائية", "category": "news", "scope": "global", "source": "fao", "url": "https://www.fao.org/newsroom/detail/more-food-longer-supply-chains-and-new-vulnerabilities-have-reshaped-global-agrifood-systems/en", "image": "https://www.fao.org/media/images/newsroomlibraries/breafing-notes/uf1bwnt-banco-de-alimentos-en-lo-valledor-chile_54399430140_o31ad076b-ab9e-490f-9b90-5f6562ccd162.jpg?sfvrsn=9727e5b5_2", "added": "2026-12-04"},
