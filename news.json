@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T03:56:52Z",
+  "updated": "2026-12-07T03:57:08Z",
   "sources": {
     "who":    { "name": "منظمة الصحة العالمية", "badge": "WHO", "scope": "global", "color": "#1F77B4", "url": "https://www.who.int" },
     "fao":    { "name": "منظمة الأغذية والزراعة", "badge": "FAO", "scope": "global", "color": "#2E8B57", "url": "https://www.fao.org" },
@@ -10,6 +10,7 @@
     "jfda":   { "name": "المؤسسة العامة للغذاء والدواء", "badge": "الغذاء والدواء", "scope": "local", "color": "#E67E22", "url": "https://www.jfda.jo" }
   },
   "items": [
+    {"id": "2026-12-03-fao-soil-compaction", "date": "2026-12-03", "title": "الفاو في يوم التربة العالمي: انضغاط التربة قد يخفض المحاصيل حتى الثلث ويهدد إنتاج الغذاء", "category": "news", "scope": "global", "source": "fao", "url": "https://www.fao.org/newsroom/detail/fao-urges-action-on-soil-compaction-to-protect-food-production/en", "image": "https://www.fao.org/media/images/newsroomlibraries/breafing-notes/wsd-2026.jpg?sfvrsn=c6574bdb_2", "added": "2026-12-07"},
     {"id": "2026-12-04-fao-food-price-index-november", "date": "2026-12-04", "title": "مؤشر الفاو لأسعار الغذاء يتراجع 1.3% في نوفمبر بقيادة انخفاض أسعار السكر والذرة", "category": "news", "scope": "global", "source": "fao", "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/en", "image": "https://www.fao.org/media/images/newsroomlibraries/default-album/ffpiuf1d1az-dsc06673.jpg?sfvrsn=618ee998_2", "added": "2026-12-06"},
     {"id": "2026-12-02-fda-labeling-uniform-compliance-2030", "date": "2026-12-02", "title": "FDA تحدد 1 يناير 2030 موعدًا موحدًا للالتزام بأنظمة ملصقات الأغذية الصادرة خلال 2027–2028", "category": "regulation", "scope": "global", "source": "fda", "url": "https://www.fda.gov/food/hfp-constituent-updates/fda-issues-uniform-compliance-date-food-labeling-regulations-published-january-1-2027-december-31", "image": "", "added": "2026-12-06"},
     {"id": "2026-12-04-fao-appeal-2027-80-million", "date": "2026-12-04", "title": "الفاو تطلب 2.99 مليار دولار لمساعدة 80 مليون شخص يواجهون انعدام الأمن الغذائي في 2027", "category": "news", "scope": "global", "source": "fao", "url": "https://www.fao.org/newsroom/detail/fao-seeks-to-assist-80-million-people-in-2027/en", "image": "https://www.fao.org/media/images/newsroomlibraries/default-album/uf1dk7g-_chr2429120-gel-(1).jpg?sfvrsn=628da632_4", "added": "2026-12-05"},
