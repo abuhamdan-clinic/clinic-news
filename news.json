@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11T03:56:55Z",
+  "updated": "2026-12-12T03:51:29Z",
   "sources": {
     "who":    { "name": "منظمة الصحة العالمية", "badge": "WHO", "scope": "global", "color": "#1F77B4", "url": "https://www.who.int" },
     "fao":    { "name": "منظمة الأغذية والزراعة", "badge": "FAO", "scope": "global", "color": "#2E8B57", "url": "https://www.fao.org" },
@@ -10,6 +10,8 @@
     "jfda":   { "name": "المؤسسة العامة للغذاء والدواء", "badge": "الغذاء والدواء", "scope": "local", "color": "#E67E22", "url": "https://www.jfda.jo" }
   },
   "items": [
+    {"id": "2026-12-10-efsa-salmonella-eggs-zoonoses-2025", "date": "2026-12-10", "title": "تقرير أوروبي: السالمونيلا أبرز مسببات التفشيات الغذائية عام 2025، والبيض ومنتجاته في مقدمة المصادر", "category": "news", "scope": "global", "source": "efsa", "url": "https://www.efsa.europa.eu/en/news/salmonella-eggs-remains-leading-cause-foodborne-outbreaks-eu", "image": "https://www.efsa.europa.eu/sites/default/files/styles/social_media_share/public/2026-12/eggs-kitchen-2755399169.jpg?h=7e45ed25&itok=EVijoRjU", "added": "2026-12-12"},
+    {"id": "2026-12-11-fda-yellow-dock-root-salmonella", "date": "2026-12-11", "title": "سحب عبوات من جذر الحُمّاض الأصفر العشبي في أمريكا لاحتمال تلوثها بالسالمونيلا", "category": "regulation", "scope": "global", "source": "fda", "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health", "image": "https://www.fda.gov/files/styles/recall_image_small/public/2026-12dec-11_sfh_recall_salmonella_press_release.jpeg?itok=ki-73tmX", "added": "2026-12-12"},
     {"id": "2026-12-10-fao-food-safety-future-trends", "date": "2026-12-10", "title": "تقرير استشرافي من فاو يرصد ثمانية اتجاهات عالمية ستؤثر في سلامة الغذاء مستقبلًا، منها الأغذية الجديدة والملوثات الناشئة", "category": "news", "scope": "global", "source": "fao", "url": "https://www.fao.org/newsroom/detail/fao-report-identifies-key-global-trends-shaping-the-future-of-food-safety/en", "image": "https://www.fao.org/media/images/newsroomlibraries/default-album/foresight-report-photo.jpg?sfvrsn=729ab55e_4", "added": "2026-12-11"},
     {"id": "2026-12-10-who-healthy-diets-assessment-guidance", "date": "2026-12-10", "title": "منظمة الصحة العالمية وفاو ويونيسف تطلق إرشادات لتقييم مدى صحة الأنظمة الغذائية وطنيًا وعالميًا", "category": "recommendation", "scope": "global", "source": "who", "url": "https://www.who.int/news-room/events/detail/2026/12/10/default-calendar/guidance-for-national-and-global-assessment-of-the-healthiness-of-diets", "image": "https://www.who.int/images/default-source/departments/nutrition/nfs/guidance-for-national-and-global-assessment-of-the-healthiness-of-diets.png?sfvrsn=52f7c22c_2", "added": "2026-12-10"},
     {"id": "2026-12-08-efsa-avian-influenza-rising", "date": "2026-12-08", "title": "الهيئة الأوروبية: إصابات الطيور بإنفلونزا الطيور ترتفع في أوروبا والخطر على العامة يبقى منخفضًا", "category": "news", "scope": "global", "source": "efsa", "url": "https://www.efsa.europa.eu/en/news/avian-influenza-detections-birds-rising-europe-and-expected-remain-high", "image": "https://www.efsa.europa.eu/sites/default/files/styles/social_media_share/public/2026-12/ducks_2047082105.jpg?h=3eaaaaa8&itok=0Ao14Gp4", "added": "2026-12-09"},
