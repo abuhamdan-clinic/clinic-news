@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T03:56:42Z",
+  "updated": "2026-12-14T03:57:21Z",
   "sources": {
     "who":    { "name": "منظمة الصحة العالمية", "badge": "WHO", "scope": "global", "color": "#1F77B4", "url": "https://www.who.int" },
     "fao":    { "name": "منظمة الأغذية والزراعة", "badge": "FAO", "scope": "global", "color": "#2E8B57", "url": "https://www.fao.org" },
@@ -10,6 +10,7 @@
     "jfda":   { "name": "المؤسسة العامة للغذاء والدواء", "badge": "الغذاء والدواء", "scope": "local", "color": "#E67E22", "url": "https://www.jfda.jo" }
   },
   "items": [
+    {"id": "2026-12-11-fda-zenith-bakreu-dried-goby", "date": "2026-12-11", "title": "تنبيه أمريكي بسحب سمك «غوبي» مجفف من علامة «باكريو» لعدم إزالة أحشائه بشكل سليم", "category": "regulation", "scope": "global", "source": "fda", "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby", "image": "", "added": "2026-12-14"},
     {"id": "2026-12-11-fda-zenith-bakreu-dried-taranka", "date": "2026-12-11", "title": "سحب سمك «تارانكا» مجفف بالكافيار من علامة «باكريو» في أمريكا لعدم إزالة أحشائه بشكل سليم", "category": "regulation", "scope": "global", "source": "fda", "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar", "image": "", "added": "2026-12-13"},
     {"id": "2026-12-10-fda-iyasa-neem-leaf-powder", "date": "2026-12-10", "title": "سحب دفعة من مسحوق أوراق النيم العضوي في أمريكا بعد رصد السالمونيلا في عينات المنتج", "category": "regulation", "scope": "global", "source": "fda", "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/iyasa-holistics-llc-recalls-8-oz-organic-neem-leaf-powder-lot-no-25247-due-possible-salmonella", "image": "", "added": "2026-12-13"},
     {"id": "2026-12-10-fda-nuwati-toxaway-tea", "date": "2026-12-10", "title": "سحب شاي «توكساواي» العشبي في أمريكا لاحتمال تلوث مكوّن جذر الحُمّاض الأصفر بالسالمونيلا", "category": "regulation", "scope": "global", "source": "fda", "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk", "image": "", "added": "2026-12-13"},
